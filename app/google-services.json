@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "540539934485",
+    "project_id": "luontopeliapp-b5dc1",
+    "storage_bucket": "luontopeliapp-b5dc1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540539934485:android:2d48c2f6ac9ef89fa4bb1c",
+        "android_client_info": {
+          "package_name": "com.example.luontopeli"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5BiSkiuz6vzLE0mdVSg3w5DjIS8y2IiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
